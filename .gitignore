@@ -1,0 +1,12 @@
+data/*
+!data/README.md
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+results/.checkpoint.pkl
+*.log
+.DS_Store
+.idea/
+.vscode/
